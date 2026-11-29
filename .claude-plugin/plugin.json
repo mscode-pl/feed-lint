@@ -1,0 +1,19 @@
+{
+  "name": "feed-lint",
+  "version": "0.1.2",
+  "description": "Check Google Merchant and Ceneo product feeds with feed-lint and fix the export code that generates them. Includes the feed-lint MCP server.",
+  "author": {
+    "name": "MSCode",
+    "url": "https://mscode.pl"
+  },
+  "homepage": "https://github.com/mscode-pl/feed-lint#readme",
+  "repository": "https://github.com/mscode-pl/feed-lint",
+  "license": "MIT",
+  "keywords": ["product-feed", "google-merchant", "ceneo", "gtin", "ecommerce", "lint"],
+  "mcpServers": {
+    "feed-lint": {
+      "command": "npx",
+      "args": ["-y", "@mscode-pl/feed-lint", "mcp"]
+    }
+  }
+}
