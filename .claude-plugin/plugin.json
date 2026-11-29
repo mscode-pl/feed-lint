@@ -13,7 +13,7 @@
   "mcpServers": {
     "feed-lint": {
       "command": "npx",
-      "args": ["-y", "@mscode-pl/feed-lint", "mcp"]
+      "args": ["-y", "--@mscode-pl:registry=https://registry.npmjs.org", "@mscode-pl/feed-lint", "mcp"]
     }
   }
 }
