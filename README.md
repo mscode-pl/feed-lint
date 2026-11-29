@@ -237,10 +237,17 @@ Cursor, VS Code, Claude Desktop and others take the same command in their MCP co
 
 ### Agent Skill
 
-The repo ships an [Agent Skill](skills/feed-lint/SKILL.md) for Claude Code, Codex, Cursor and other agents. It finds the code that generates the feed, runs feed-lint on its output and fixes the export instead of the XML.
+The repo ships an [Agent Skill](skills/feed-lint/SKILL.md) for Claude Code, Codex, Cursor and other agents. It finds the code that generates the feed, runs feed-lint on its output and fixes the export instead of the XML. For a new export it has a reference for building Google Merchant and Ceneo feeds from scratch.
 
 ```bash
 npx skills add mscode-pl/feed-lint
+```
+
+In Claude Code, install it as a plugin from the [MSCode skills marketplace](https://github.com/mscode-pl/agent-skills). The plugin also starts the feed-lint MCP server, so there is no separate `claude mcp add` step:
+
+```
+/plugin marketplace add mscode-pl/agent-skills
+/plugin install feed-lint@mscode-skills
 ```
 
 ## What it does not check

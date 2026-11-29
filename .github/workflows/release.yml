@@ -36,13 +36,14 @@ jobs:
       - run: npm install -g npm@latest
       - run: pnpm install --frozen-lockfile
 
-      - name: Check the tag matches package.json and server.json
+      - name: Check the tag matches package.json, server.json and the Claude Code plugin
         run: |
           node -e '
             const pkg = require("./package.json");
             const server = require("./server.json");
+            const plugin = require("./.claude-plugin/plugin.json");
             const tag = process.env.TAG;
-            const versions = [pkg.version, server.version, ...server.packages.map((p) => p.version)];
+            const versions = [pkg.version, server.version, ...server.packages.map((p) => p.version), plugin.version];
             if (versions.some((v) => `v${v}` !== tag)) throw new Error(`Tag ${tag} does not match versions ${versions}`);
           '
 

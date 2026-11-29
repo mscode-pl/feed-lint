@@ -7,6 +7,8 @@ description: Check Google Merchant (Google Shopping, Meta catalog) and Ceneo XML
 
 feed-lint checks a product feed against the Google Merchant product data specification and the Ceneo XML guide and groups the findings by rule, with line numbers and product ids. Your job is to run it, find the code that produced each problem and fix the export, not the generated XML.
 
+Building a new export, or rewriting one that is broken throughout? Follow [references/build.md](references/build.md) first, then come back to step 2 to check its output.
+
 ## 1. Find the feed
 
 - A URL the user gives, or the shop's public feed URL (`/feed/google.xml`, `/ceneo.xml` and similar).
